@@ -1,0 +1,16 @@
+id,date,category,location,description,urgency,affects_many,status
+101,10-11-2026 09:15,Wi-Fi,Hostel Block B,Wi-Fi not working since morning,High,yes,Pending
+102,10-11-2026 10:40,Water supply,Hostel Block B,No water in 2nd floor washrooms,High,yes,In Progress
+103,11-11-2026 08:05,AC/Fan,C Block - Classroom 204,AC not cooling during lectures,Medium,yes,Pending
+104,11-11-2026 11:30,Wi-Fi,Hostel Block B,Wi-Fi very slow at night,Medium,yes,Pending
+105,12-11-2026 14:20,Classroom equipment,A Block - Room 101,Projector not turning on,Medium,no,Resolved
+106,13-11-2026 09:00,Cleanliness,Canteen,Tables not cleaned after lunch,Low,no,Pending
+107,13-11-2026 16:45,Electricity,Library,Power sockets not working in reading hall,High,yes,Pending
+108,14-11-2026 07:50,Mess problems,Mess Hall,Food quality complaint,Medium,yes,In Progress
+109,15-11-2026 12:10,Security issues,Main Gate,Gate light not working at night,High,no,Pending
+110,16-11-2026 18:30,Hostel maintenance,Hostel Block B,Broken window in room 214,Low,no,Resolved
+111,17-11-2026 10:00,Wi-Fi,Library,Wi-Fi keeps disconnecting,Medium,yes,Resolved
+112,18-11-2026 09:35,AC/Fan,Hostel Block B,Ceiling fan making noise,Low,no,Pending
+113,19-11-2026 13:15,Water supply,Hostel Block B,Water cooler not working,Medium,yes,Pending
+114,20-11-2026 15:00,Electricity,C Block - Classroom 204,Lights flickering,Medium,no,Pending
+115,27-11-2026 20:09,AC/Fan,Hostel C11 614,Fan not working,Medium,yes,Pending
